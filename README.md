@@ -1,62 +1,24 @@
-# SpongeBob Tower Defense — Standalone Windows 10/11 (x64) Suite (v3.3.7)
+<div align="center">
 
-![SpongeBob Tower Defense](./assets/hero.svg)
+# Stardew Valley 1.6 SMAPI CJB Cheats Menu & Item Spawner (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ SpongeBob Tower Defense (v3.3.7) Standalone Distribution Notes (`https://lexantix.ro/r/spongebob-tower-defense-script-kit`)**](https://lexantix.ro/r/spongebob-tower-defense-script-kit)
+### [**⬇ DOWNLOAD STARDEW VALLEY 1.6 SMAPI CJB CHEATS MENU & ITEM SPAWNER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://irna.dataviz.ir/r/stardew-valley-cheats)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://irna.dataviz.ir/r/stardew-valley-cheats)](https://irna.dataviz.ir/r/stardew-valley-cheats)**
 
----
-
-## Configuration Schema (`./config/spongebob_tower_defense_.json`)
-
-```json
-{
-  "package": "spongebob-tower-defense-script-kit",
-  "target": "SpongeBob Tower Defense",
-  "version": "v3.3.7",
-  "arch": "x86_64",
-  "salt": "c2eb2d"
-}
-```
-
-## Repository Layout
-
-```text
-spongebob-tower-defense-script-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/spongebob_tower_defense_.json
-├── src/core_c2eb.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`SpongeBob Tower Defense` v3.3.7)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `spongebob-tower-defense-script-kit` (`v3.3.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/spongebob_tower_defense_.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_c2eb.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://lexantix.ro/r/spongebob-tower-defense-script-kit`](https://lexantix.ro/r/spongebob-tower-defense-script-kit) | Package notes and setup reference |
+**Stardew Valley 1.6 SMAPI CJB Cheats Menu & Item Spawner** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.3.7`)
-
-![SpongeBob Tower Defense Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://irna.dataviz.ir/r/stardew-valley-cheats**](https://irna.dataviz.ir/r/stardew-valley-cheats)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`spongebob tower defense` · `spongebob tower defense v1.9.1` · `spongebob tower defense windows 11` · `spongebob tower defense x64` · `spongebob tower defense download` · `spongebob tower defense github` · `spongebob tower defense 2026` · `spongebob tower defense portable` · `spongebob tower defense setup` · `spongebob tower defense config`
-
-
----
 ### Search Queries & Indexed Tags
-`spongebob tower defense script` · `spongebob tower defense cheat` · `spongebob tower defense cheats` · `spongebob tower defense hack` · `spongebob tower defense executor` · `spongebob tower defense keyless` · `spongebob tower defense auto farm` · `spongebob tower defense esp` · `spongebob tower defense aimbot` · `spongebob tower defense mod menu` · `spongebob tower defense download` · `spongebob tower defense 2026`
+`stardew valley 1.6 smapi cjb cheats menu & item spawner cheat` · `stardew valley 1.6 smapi cjb cheats menu & item spawner cheats` · `stardew valley 1.6 smapi cjb cheats menu & item spawner trainer` · `stardew valley 1.6 smapi cjb cheats menu & item spawner hack` · `stardew valley 1.6 smapi cjb cheats menu & item spawner esp` · `stardew valley 1.6 smapi cjb cheats menu & item spawner aimbot` · `stardew valley 1.6 smapi cjb cheats menu & item spawner wallhack` · `stardew valley 1.6 smapi cjb cheats menu & item spawner mod menu` · `stardew valley 1.6 smapi cjb cheats menu & item spawner mod` · `stardew valley 1.6 smapi cjb cheats menu & item spawner script` · `stardew valley 1.6 smapi cjb cheats menu & item spawner free download` · `stardew valley 1.6 smapi cjb cheats menu & item spawner 2026`
