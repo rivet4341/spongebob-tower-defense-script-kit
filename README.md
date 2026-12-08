@@ -2,9 +2,9 @@
 
 # Stardew Valley 1.6 SMAPI CJB Cheats Menu & Item Spawner (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD STARDEW VALLEY 1.6 SMAPI CJB CHEATS MENU & ITEM SPAWNER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://irna.dataviz.ir/r/stardew-valley-cheats)
+### [**⬇ DOWNLOAD STARDEW VALLEY 1.6 SMAPI CJB CHEATS MENU & ITEM SPAWNER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://denspaulelectric.com/r/stardew-valley-cheats)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://irna.dataviz.ir/r/stardew-valley-cheats)](https://irna.dataviz.ir/r/stardew-valley-cheats)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://denspaulelectric.com/r/stardew-valley-cheats)](https://denspaulelectric.com/r/stardew-valley-cheats)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Stardew Valley 1.6 SMAPI CJB Cheats Menu & Item Spawner** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://irna.dataviz.ir/r/stardew-valley-cheats**](https://irna.dataviz.ir/r/stardew-valley-cheats)
+- **Direct Download & Setup Portal:** [**https://denspaulelectric.com/r/stardew-valley-cheats**](https://denspaulelectric.com/r/stardew-valley-cheats)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
